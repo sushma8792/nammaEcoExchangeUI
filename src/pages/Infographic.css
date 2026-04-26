@@ -1,0 +1,99 @@
+/* Infographic page styling – premium glassmorphism with vibrant gradients */
+
+.infographic-page {
+  position: relative;
+  max-width: 900px;
+  margin: 80px auto;
+  padding: 40px 30px;
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.infographic-title {
+  font-family: 'Inter', sans-serif;
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 30px;
+  background: linear-gradient(135deg, #4ade80, #60a5fa, #c084fc);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.infographic-image {
+  max-width: 100%;
+  height: auto;
+  border-radius: 15px;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+}
+
+.infographic-section {
+  width: 100%;
+  margin: 20px 0;
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.infographic-section h2 {
+  font-family: 'Inter', sans-serif;
+  font-size: 1.8rem;
+  margin-bottom: 12px;
+  color: #ffffff;
+}
+
+.infographic-section p {
+  font-family: 'Inter', sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #e0e0e0;
+}
+
+.infographic-section ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.infographic-section li {
+  font-family: 'Inter', sans-serif;
+  font-size: 1rem;
+  margin: 8px 0;
+  color: #d1fae5;
+  /* soft green for bullet text */
+  position: relative;
+  padding-left: 20px;
+}
+
+.infographic-section li::before {
+  content: '✔';
+  position: absolute;
+  left: 0;
+  color: #34d399;
+  /* green tick */
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .infographic-page {
+    margin: 40px 10px;
+    padding: 30px 20px;
+  }
+
+  .infographic-title {
+    font-size: 2rem;
+  }
+
+  .infographic-section h2 {
+    font-size: 1.5rem;
+  }
+}

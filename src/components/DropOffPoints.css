@@ -1,0 +1,156 @@
+.dropoff {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-xl);
+  padding: 28px 32px;
+  transition: all var(--transition-base);
+}
+
+.dropoff:hover {
+  border-color: var(--border-accent);
+  box-shadow: var(--shadow-glow);
+}
+
+.dropoff__header {
+  margin-bottom: 24px;
+}
+
+.dropoff__title {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+}
+
+.dropoff__subtitle {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.dropoff__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.dropoff__card {
+  padding: 20px;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  transition: all var(--transition-fast);
+}
+
+.dropoff__card:hover {
+  border-color: var(--border-accent);
+  background: var(--bg-card-hover);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.dropoff__card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.dropoff__card-info {
+  min-width: 0;
+}
+
+.dropoff__card-name {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+}
+
+.dropoff__card-address {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  line-height: 1.4;
+}
+
+.dropoff__card-distance {
+  flex-shrink: 0;
+  padding: 6px 12px;
+  background: rgba(74, 222, 128, 0.08);
+  border-radius: 100px;
+}
+
+.dropoff__card-distance:hover {
+  flex-shrink: 0;
+  padding: 6px 12px;
+  background: rgba(103, 105, 104, 0.08);
+  border-radius: 100px;
+}
+
+.dropoff__card-distance-value {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--accent-green);
+}
+
+.dropoff__card-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.dropoff__card-tag {
+  padding: 4px 10px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  background: rgba(74, 222, 128, 0.04);
+  border: 1px solid var(--border-subtle);
+  border-radius: 100px;
+}
+
+.dropoff__card-bottom {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  padding-top: 4px;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.dropoff__card-hours {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+.dropoff__card-rating {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  font-weight: 600;
+}
+
+.dropoff__card-status {
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 100px;
+  margin-left: auto;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.dropoff__card-status--open {
+  background: rgba(74, 222, 128, 0.1);
+  color: var(--accent-green);
+}
+
+.dropoff__card-distance-link {
+  color: var(--accent-green);
+  font-weight: 700;
+  text-decoration: none;
+  padding: 4px 8px;
+  transition: all var(--transition-fast);
+}

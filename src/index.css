@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+  /* Color Palette — eco-inspired dark theme */
+  --bg-primary: #0a0f0d;
+  --bg-secondary: #111a16;
+  --bg-card: #151f1a;
+  --bg-card-hover: #1a2922;
+  --bg-glass: rgba(21, 31, 26, 0.65);
+
+  --border-subtle: rgba(74, 222, 128, 0.08);
+  --border-accent: rgba(74, 222, 128, 0.2);
+
+  --text-primary: #e8f5ec;
+  --text-secondary: #8ba898;
+  --text-muted: #5a7a68;
+
+  --accent-green: #4ade80;
+  --accent-emerald: #34d399;
+  --accent-teal: #2dd4bf;
+  --accent-lime: #a3e635;
+  --accent-amber: #fbbf24;
+  --accent-rose: #fb7185;
+
+  --gradient-primary: linear-gradient(135deg, #4ade80, #34d399);
+  --gradient-hero: linear-gradient(135deg, rgba(74, 222, 128, 0.15), rgba(52, 211, 153, 0.05));
+
+  --accent-green: #4ade80;
+  --accent-emerald: #34d399;
+  --accent-teal: #2dd4bf;
+  --accent-lime: #a3e635;
+  --accent-amber: #fbbf24;
+  --accent-rose: #fb7185;
+
+  --gradient-primary: linear-gradient(135deg, #4ade80, #34d399);
+  --gradient-hero: linear-gradient(135deg, rgba(74, 222, 128, 0.15), rgba(52, 211, 153, 0.05));
+  --gradient-glow: radial-gradient(ellipse at 50% 0%, rgba(74, 222, 128, 0.12) 0%, transparent 60%);
+
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.5);
+  --shadow-glow: 0 0 40px rgba(74, 222, 128, 0.08);
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+
+  --transition-fast: 0.15s ease;
+  --transition-base: 0.25s ease;
+  --transition-slow: 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  line-height: 1.6;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-primary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-accent);
+  border-radius: 3px;
+}
+
+::selection {
+  background: rgba(74, 222, 128, 0.25);
+  color: var(--text-primary);
+}
